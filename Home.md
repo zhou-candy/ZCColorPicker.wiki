@@ -5,7 +5,7 @@ Welcome to the ZCColorPicker wiki!
 色盘选择器，可以设置初始颜色，随意拖动选色器选择任意颜色。
 
 ```oc
-WEAKSELF(self)
+    WEAKSELF(self)
     self.picker = [[ZCColorPicker alloc] initWithFrame:CGRectMake((DEVICE_WIDTH - 210)/2, 120, 210, 210) bubble:20];
     self.picker.complention = ^(UIColor *color, BOOL update) {
         weakSelf.view.backgroundColor = color;
